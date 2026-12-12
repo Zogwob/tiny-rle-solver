@@ -1,0 +1,1 @@
+lines = require('fs'), file = lines.readdirSync('/input')[0], lines.writeFileSync('/output/' + file.slice(0, -2) + 'out', lines.readFileSync('/input/' + file, 'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g, line => line.length + line[0]))
